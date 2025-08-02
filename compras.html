@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Compras</title>
+</head>
+<body>
+    <header>
+        <img class="icono" src="logo.png" alt="">
+        <nav>
+            <a href="index.html" class="enlace">Index</a>
+            <a href="servicios.html" class="enlace">Servicios</a>
+            <a href="empleados.html" class="enlace">Empleados</a>
+            <a href="clientes.html" class="enlace">Clientes</a>
+        </nav>
+    </header>
+
+    <section>
+
+        <h1>Compras</h1>
+
+        <article>
+            <form id="formCompra">
+                <label for="">Cliente: 
+                    <select id="nomCliente">
+                        <option value="">Seleccione Cliente</option>
+                    </select>
+                </label>
+                <label for="">Articulo:
+                    <select id="articulo">
+                        <option value="">Seleccione Articulo</option>
+                    </select>
+                </label>
+                <input type="number" id="cantidad" placeholder="Cantidad" min="1" required>
+                <button type="submit">Agregar Compra</button>
+            </form>
+        </article>
+
+        <article>
+            <div id="mostrarCompras"></div>
+        </article>
+    
+    </section>
+
+    <script src="compras.js"></script>
+
+    <hr>
+    <footer>
+        <article>
+            <h2 class="titulo-formulario">ClipOffice</h2>
+            <ul class="footer-izquierda">
+                <li class="footer-izquierda">Preguntas frecuentes.</li>
+                <li class="footer-izquierda">Acerca de nosotros.</li>
+                <li class="footer-izquierda">Terminos y condiciones.</li>
+            </ul>
+        </article>
+        <article>
+            <h2 class="titulo-formulario">Nuestras oficinas</h2>
+            <p>48 Olive street, Rhode Island - Pawtucket, Estados Unidos</p>
+            <p>PBX (+502) 41485263</p>
+            <p><i>Derechos Reservados &copy; 2025 - Jefree Suruy</i></p>
+        </article>
+        <article>
+            <h2 class="titulo-formulario">Contactanos</h2>
+            <form action="" class="formulario-contacto">
+                <input type="text" class="inp-contacto" placeholder="Nombre" required>
+                <input type="number" class="inp-contacto" placeholder="Numero Telefónico" required>
+                <input type="email" class="inp-contacto" placeholder="Correo Electrónico" required>
+                <textarea class="inp-contacto" placeholder="Mensaje"></textarea required>
+                <input class="btn-contacto" type="submit" value="Enviar">
+            </form>
+        </article>
+    </footer>
+
+</body>
+</html>

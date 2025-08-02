@@ -1,0 +1,424 @@
+body{
+    padding: 30px;
+    color: #1b2631;
+    background-color: #fff;
+    font-size: 1.2rem;
+}
+
+.logo{
+    width: 300px;
+    transition: .8s;
+    &:hover{
+        scale: 1.1;
+        filter: drop-shadow(2px 2px 4px #111);
+    }
+}
+
+.icono{
+    width: 60px;
+    transition: .8s;
+    &:hover{
+        scale: 1.1;
+        filter: drop-shadow(2px 2px 4px #111);
+    }
+}
+
+header{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    max-width: 100%;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+    position: sticky;
+    top: 0;
+
+    animation: header-bar linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 100px;
+}
+
+@keyframes header-bar{
+    100%{
+        background: rgba(206, 206, 207,.8);
+        border-radius: 8px;
+        padding: 20px;
+        z-index: 1;
+    }
+}
+
+@keyframes nav-color{
+    100%{
+        color: #1b2631;
+        z-index: 1;
+    }
+}
+
+.enlace{
+    display: inline-block;
+    padding: 0px 10px;
+    text-decoration: none;
+    color: #1b2631;
+    font-size: 1.4rem;
+    transition: .5s;
+    
+    animation: nav-color linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0 100px;
+    
+    &:hover{
+        color: #adb95f !important;
+        text-shadow: 1px 1px 2px #111 !important;
+        scale: 1.1;
+    }
+}
+
+nav{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 30px;
+}
+
+h1, h2{
+    text-align: center;
+    color: #40a18f;
+}
+
+
+.parrafo-index{
+    padding: 0% 5%;
+    text-align: justify;
+    margin-bottom: 30px;
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+input,  button{
+    width: 50%;
+    border-radius: 8px;    
+    padding: 8px;
+}
+
+select{
+    padding: 8px;
+    border-radius: 8px;
+}
+
+img{
+    transition: .8s;
+    &:hover{
+        scale: 1.1;
+        filter: drop-shadow(4px 4px 6px #111);
+    }
+}
+
+#mostrarServicios, #mostrarEmpleados, #mostrarCompras{
+    padding: 0% 5%;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.servicio, .empleado, .compra{
+    display: flex;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    flex: 1 1 calc(50% - 30px);
+    box-sizing: border-box;
+    transition: .8s;
+    background-color: #f4f4f4;
+    color: #111;
+    padding: 0px 50px;
+    border-radius: 8px;
+    line-height: 1.6;
+    &:hover{
+        box-shadow: 0 0 4px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f;
+        scale: 1.04;
+    }
+}
+
+.fotoEmpleado{
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;    
+}
+
+
+button{
+    margin-top: 10px;
+    background-color: #acbcc2;
+    color: #1b2631;
+    transition: .8s;
+    &:hover{
+        background: #40a18f;
+        color: #fff;
+        box-shadow: 0 0 4px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f;
+        scale: 1.04;
+    }
+}
+
+
+hr{
+    margin: 0px 4vw;
+    border: none;
+    height: 4px;
+    background-color: #acbcc2;
+}
+
+footer{
+    padding: 20px 4vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 100%;
+    height: 40px;
+    border-radius: 6px;
+}
+
+.footer-izquierda{
+    margin-bottom: 18px;
+}
+
+.formulario-contacto{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    margin-bottom: 20PX;
+}
+
+.inp-contacto{
+    padding: 12px 20px;
+    border-radius: 8px;
+    min-width: 300px;
+}
+
+textarea{
+    border: 2px solid #111;
+    resize: none;
+    padding: 0px 20px;
+    font-family: sans-serif;
+}
+
+.btn-contacto{
+    display: inline-block;
+    background-color: #acbcc2;
+    padding: 12px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: #111;
+    transition: .8s;
+}
+
+.btn-contacto:hover{
+    background-color: #40a18f;
+    color: #fff;
+    box-shadow: 0 0 4px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f;
+    transform: scale(1.1);
+}
+
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: start;
+}
+.rating input {
+    display: none;
+}
+.rating label {
+    font-size: 30px;
+    color: lightgray;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+.rating input:checked ~ label,
+.rating label:hover,
+.rating label:hover ~ label {
+    color: #40a18f;
+}
+
+.estrellas {
+    color: #fff;
+    font-size: 24px;
+    letter-spacing: 2px;
+}
+
+
+#mostrarClientes{
+    margin: 50px 0px;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+
+
+.cliente{
+    perspective: 1000px;
+    min-width: 30%;
+    border-radius: 8px;
+    height: 250px;
+    transition: .8s;
+    box-shadow: 0 0 4px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f, 0 0 10px #40a18f;
+
+    &:hover{
+        background-color: #40a18f;
+        box-shadow: 0 0 4px #fff, 0 0 10px #fff, 0 0 10px #fff, 0 0 10px #fff;
+    }
+}
+
+.item-comentario{
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+    transition: transform 1.8s;
+}
+
+.cliente:hover .item-comentario{
+    transform: rotateY(180deg);
+}
+
+.frente, .reverso{
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.3rem;
+    border-radius: 8px;
+    flex-direction: column;
+}
+
+.reverso{
+    color: #fff;
+    transform: rotateY(180deg);
+    display: flex;
+}
+
+.comentario-reverso{
+    text-align: justify;
+    padding: 30px;
+}
+
+/* ===== Pantallas grandes: Escritorio (desde 1025px en adelante) ===== */
+@media screen and (min-width: 1025px) {
+    body {
+        font-size: 1.2rem;
+    }
+}
+
+/* ===== Pantallas medianas: Tabletas (entre 768px y 1024px) ===== */
+@media screen and (max-width: 1024px) and (min-width: 768px) {
+    body {
+        font-size: 1.1rem;
+    }
+
+    .logo {
+        width: 220px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+    }
+
+    .inp-contacto, .btn-contacto, input, button {
+        width: 80%;
+    }
+
+    .cliente {
+        min-width: 40%;
+    }
+}
+
+/* ===== Pantallas pequeñas: Celulares (hasta 767px) ===== */
+@media screen and (max-width: 767px) {
+    body {
+        font-size: 1rem;
+        padding: 10px;
+    }
+
+    .logo {
+        width: 180px;
+    }
+
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .parrafo-index {
+        padding: 0% 2%;
+    }
+
+    .servicio, .empleado, .compra {
+        flex-direction: column;
+        padding: 20px;
+    }
+
+    .fotoEmpleado {
+        width: 100px;
+        height: 100px;
+    }
+
+    .inp-contacto,
+    .btn-contacto,
+    input,
+    button,
+    textarea {
+        width: 90% !important;
+        max-width: 90vw;
+        box-sizing: border-box;
+    }
+
+    .formulario-contacto {
+        width: 100%;
+        align-items: center;
+    }
+
+    .cliente {
+        min-width: 75%;
+    }
+
+    footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        height: auto;
+        padding: 20px 10px;
+    }
+
+    article {
+        width: 100%;
+    }
+}

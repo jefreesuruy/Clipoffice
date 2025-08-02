@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Servicios</title>
+</head>
+<body>
+    <header>
+        <img class="icono" src="logo.png" alt="logo">
+        <nav>
+            <a class="enlace" href="index.html">Inicio</a>
+            <a class="enlace" href="empleados.html">Empleados</a>
+            <a class="enlace" href="clientes.html">Clientes</a>
+            <a class="enlace" href="compras.html">Compras</a>
+        </nav>
+    </header>
+    
+    <section>
+
+        <h1>Servicios</h1>
+        
+        <article>
+            <form id="formServicio">
+                <input type="text" id="articulo" placeholder="Articulo" required>
+                <input type="text" id="descripcion" placeholder="Descripción">
+                <input type="number" id="precio" placeholder="Precio" required>
+                <input type="url" id="imagen" placeholder="URL de la imagen">
+                <button type="submit">Agregar Suministro</but>
+            </form>
+        </article>
+        
+        <article>
+            <div id="mostrarServicios"></div>
+        </article>
+        
+        <script src="servicios.js"></script>
+
+    </section>
+    
+    <hr>
+    <footer>
+        <article>
+            <h2 class="titulo-formulario">ClipOffice</h2>
+            <ul class="footer-izquierda">
+                <li class="footer-izquierda">Preguntas frecuentes.</li>
+                <li class="footer-izquierda">Acerca de nosotros.</li>
+                <li class="footer-izquierda">Terminos y condiciones</li>
+            </ul>
+        </article>
+        <article>
+            <h2 class="titulo-formulario">Nuestras oficinas</h2>
+            <p>157 Franklin Rd, Brentwood, TN 37027, Estados Unidos</p>
+            <p>PBX (+502) 86963549</p>
+            <p><i>Derechos Reservados &copy; 2025 - Jefree Suruy</i></p>
+        </article>
+        <article>
+            <h2 class="titulo-formulario">Contactanos</h2>
+            <form class="formulario-contacto" action="">
+                <input class="inp-contacto" type="text" placeholder="Nombre">
+                <input class="inp-contacto" type="number" placeholder="Número Telefónico">
+                <input class="inp-contacto" type="email" placeholder="Correo Electrónico" required>
+                <textarea class="inp-contacto" placeholder="Comentarios" required></textarea>
+                <input class="btn-contacto" type="submit" value="Enviar">
+            </form>
+        </article>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Clientes</title>
+</head>
+<body>
+    <header>
+        <img class="icono" src="logo.png" alt="">
+        <nav>
+            <a class="enlace" href="index.html">Inicio</a>
+            <a href="servicios.html" class="enlace">Servicios</a>
+            <a href="empleados.html" class="enlace">Empleados</a>
+            <a href="compras.html" class="enlace">Compras</a>
+        </nav>
+    </header>
+    
+    <section>
+
+        <h1>Clientes</h1>
+
+        <article>
+            <form action="" id="formCliente">
+                <input type="text" id="nomCliente" placeholder="Nombre" required>
+                <input type="email" id="correo" required placeholder="Correo">
+                <input type="text" id="comentario" required placeholder="Comentario">
+                <div class="rating">
+                    <input type="radio" id="star5" name="rating" value="5" required>
+                    <label for="star5">★</label>
+                    <input type="radio" id="star4" name="rating" value="4">
+                    <label for="star4">★</label>
+                    <input type="radio" id="star3" name="rating" value="3">
+                    <label for="star3">★</label>
+                    <input type="radio" id="star2" name="rating" value="2">
+                    <label for="star2">★</label>
+                    <input type="radio" id="star1" name="rating" value="1">
+                    <label for="star1">★</label>
+                    <p>Calificación:</p>
+                </div>
+                <button type="submit">Agregar Comentario</button>
+                
+            </form>
+        </article>
+
+        <article>
+            <div id="mostrarClientes"></div>
+        </article>
+
+        <script src="clientes.js"></script>
+
+    </section>
+
+    <hr>
+    <footer>
+        <article>
+            <h2 class="titulo-formulario">ClipOffice</h2>
+            <ul class="footer-izquierda">
+                <li class="footer-izquierda">Preguntas frecuentes.</li>
+                <li class="footer-izquierda">Acerca de nosotros.</li>
+                <li class="footer-izquierda">Terminos y condiciones.</li>
+            </ul>
+        </article>
+        <article>
+            <h2 class="titulo-formulario">Nuestras oficinas</h2>
+            <p>48 Olive street, Rhode Island - Pawtucket, Estados Unidos</p>
+            <p>PBX (+502) 41485263</p>
+            <p><i>Derechos Reservados &copy; 2025 - Jefree Suruy</i></p>
+        </article>
+        <article>
+            <h2 class="titulo-formulario">Contactanos</h2>
+            <form action="" class="formulario-contacto">
+                <input type="text" class="inp-contacto" placeholder="Nombre" required>
+                <input type="number" class="inp-contacto" placeholder="Numero Telefónico" required>
+                <input type="email" class="inp-contacto" placeholder="Correo Electrónico" required>
+                <textarea class="inp-contacto" placeholder="Mensaje"></textarea required>
+                <input class="btn-contacto" type="submit" value="Enviar">
+            </form>
+        </article>
+    </footer>
+
+</body>
+</html>
